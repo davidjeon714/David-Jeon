@@ -1,0 +1,6 @@
+{
+  "name": "해외 기술질의(RFI) 대시보드",
+  "description": "해외 기술질의 대응 현황을 관리하고 AI 인사이트를 제공하는 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
